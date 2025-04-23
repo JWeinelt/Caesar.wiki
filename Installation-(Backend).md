@@ -13,42 +13,11 @@
 - Minimum disk space: 1GB
 - Memory: At least 1GB free
 
-# Requirements (Clients)
-
-- Java JRE 17 or newer (version with Java 8 will be available later)
-- Open.GLES 2.0 **or** 3.0 compatible graphics
-- At least 300MB free disk space
-- At least 3 GB memory
-- Windows XP or newer; Linux: every distribution based on Debian/Ubuntu or Arch Linux [See list]()
-
-> [!WARNING]  
-> Natively, Windows XP is supported. But we don't officially support such old systems. Also, Windows 10 will be supported by us until October 2027.
-
-
-# Supported and tested systems
-| System | Supported | Tested |
-| ------ | --------- | ------ |
-| Debian 11-13 | ⚠️ | ⚠️ |
-| Ubuntu | ⚠️ | ❌ |
-| Arch Linux | ⚠️ | ❌ |
-| Cutefish OS | ⚠️ | ❌ |
-| Zorin OS | ⚠️ | ❌ |
-| Windows XP-8.1 | ⚠️ | ❌ |
-| Windows 10 | ✅ | ✅ |
-| Windows 11 | ✅ | ⚠️ |
-| Windows Server 2012-2020 | ⚠️ | ⚠️ |
-| MacOS High Sierra | ⚠️ | ❌ |
-| Old MacOS versions | ⚠️ | ❌ |
-
-⚠️ = May work or is too heavy to maintain at this time.
-
-> As Julian Weinelt does not have a Mac, he's not able to test or export it. If you want to help, please open a ticket on Discord!
-
 
 # Getting started
 This documentation is divided into the setup steps for Linux and Windows, as the setup may vary between these systems. First, we start by installing the Caesar Backend on your Linux server.
 
-## Installing backend on Linux server
+## Installing on Linux server
 
 > [!TIP]
 > On Linux systems, we recommend using ``wget`` to download the zip-file. Alternatively, you may use 
@@ -142,7 +111,7 @@ Now, you only have to execute
 ```
 There you go! Caesar is now starting.
 
-## Installing backend on Windows
+## Installing on Windows
 > [!WARNING]
 > Although Windows is often used in business environments, we highly recommend using Caesar on Linux.
 
