@@ -1,1 +1,1 @@
-The Caesar Wiki can be found [here](https://caesar.julianweinelt.de/docs).
+The Caesar Wiki can be found [here](https://docs.caesarnet.cloud).
