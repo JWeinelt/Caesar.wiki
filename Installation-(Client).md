@@ -28,6 +28,8 @@
 
 > As Julian Weinelt does not have a Mac, he's not able to test or export it. If you want to help, please open a ticket on Discord!
 
+Any help is welcome! If you test Caesar on a system not listed here or marked as not tested, please open an issue!
+
 ## Installing on Windows
 
 ## Installing on Linux
