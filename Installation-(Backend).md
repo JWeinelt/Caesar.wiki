@@ -14,6 +14,8 @@
 - Minimum disk space: 1GB
 - Memory: At least 1GB free
 
+> [!WARNING]  
+> Natively, Windows XP is supported. But we don't officially support such old systems. Also, Windows 10 will be supported by us until October 2027.
 
 # Getting started
 This documentation is divided into the setup steps for Linux and Windows, as the setup may vary between these systems. First, we start by installing the Caesar Backend on your Linux server.
