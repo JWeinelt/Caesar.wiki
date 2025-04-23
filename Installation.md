@@ -1,3 +1,4 @@
+
 # Requirements (backend); Unix-like systems
 
 - Java 21 or newer
@@ -140,3 +141,17 @@ Now, you only have to execute
 ./start.sh
 ```
 There you go! Caesar is now starting.
+
+## Installing backend on Windows
+> [!WARNING]
+> Although Windows is often used in business environments, we highly recommend using Caesar on Linux.
+
+First, you have to download the latest version (or the version you want to use) from [GitHub](https://github.com/JWeinelt/Caesar/releases). Save it at any location you want to run later. You have two options on Windows:
+- Download the .zip-File like on Linux
+- Download the setup.exe file to automatically download and extract all needed files to a directory of your liking.
+
+If you downloaded the zip-File, extract it into the location you want Caesar to be run.
+
+> [!NOTE]
+> If you are using the self-extracting `setup.exe` file, you may need administrative permissions if you want Caesar to be run in e.g. `C:\Program Files\`.
+
