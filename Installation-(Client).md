@@ -38,6 +38,9 @@ Both parts are connected to each other using a *web socket.*
 There are some additional parts that are going to be downloaded
 
 ## Installing on Windows
+First, download the latest [Setup File](https://github.com/JWeinelt/Caesar/releases).
+
+Double-click it to run. Follow the instructions on your screen.
 
 ## Installing on Linux
 ## Installing on MacOS
