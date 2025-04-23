@@ -9,6 +9,25 @@
 > [!WARNING]  
 > Natively, Windows XP is supported. But we don't officially support such old systems. Also, Windows 10 will be supported by us until October 2027.
 
+### Supported and tested systems
+| System | Supported | Tested |
+| ------ | --------- | ------ |
+| Debian 11-13 | ⚠️ | ⚠️ |
+| Ubuntu | ⚠️ | ❌ |
+| Arch Linux | ⚠️ | ❌ |
+| Cutefish OS | ⚠️ | ❌ |
+| Zorin OS | ⚠️ | ❌ |
+| Windows XP-8.1 | ⚠️ | ❌ |
+| Windows 10 | ✅ | ✅ |
+| Windows 11 | ✅ | ⚠️ |
+| Windows Server 2012-2020 | ⚠️ | ⚠️ |
+| MacOS High Sierra | ⚠️ | ❌ |
+| Old MacOS versions | ⚠️ | ❌ |
+
+⚠️ = May work or is too heavy to maintain at this time.
+
+> As Julian Weinelt does not have a Mac, he's not able to test or export it. If you want to help, please open a ticket on Discord!
+
 ## Installing on Windows
 
 ## Installing on Linux
