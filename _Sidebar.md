@@ -1,7 +1,6 @@
 ## 📚 Table of contents
 
 - [[Home]]
-- [[Introduction]]
 - [[Installation (Backend)]]
 - [[Installation (Client)]]
 - [[Setup Guide]]
