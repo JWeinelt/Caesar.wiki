@@ -5,9 +5,11 @@
 - [[Install (Backend)]]
 - [[Install (Frontend)]]
 - [[Setup Guide]]
-- [[How to secure Caesar]]
+  - [[Further Steps]]
+  - [[How to secure Caesar]]
 - [[API]]
-- - [[Developer Conventions]]
+  - [[Developer Conventions]]
+  - [[API Reference]]
 - [[FAQ]]
 - [Website](https://caesarnet.cloud)
 
