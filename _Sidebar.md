@@ -4,6 +4,7 @@
 - [[Installation (Backend)]]
 - [[Installation (Client)]]
 - [[Setup Guide]]
+  - [[Database]]
   - [[Further Steps]]
   - [[How to secure Caesar]]
 - [[API]]
