@@ -30,6 +30,13 @@
 
 Any help is welcome! If you test Caesar on a system not listed here or marked as not tested, please open an issue!
 
+## How the client works
+In general, the client for Caesar is divided into 2 parts: the Frontend and the *Worker*.
+The Frontend will display information on your screen, while the worker handles background processes, notifications, downloads and so on.
+Both parts are connected to each other using a *web socket.*
+
+There are some additional parts that are going to be downloaded
+
 ## Installing on Windows
 
 ## Installing on Linux
