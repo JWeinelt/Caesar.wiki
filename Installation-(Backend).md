@@ -1,5 +1,5 @@
 
-# Requirements (backend); Unix-like systems
+# Requirements Unix-like systems
 
 - Java 21 or newer
 - ``screen`` application
@@ -7,8 +7,9 @@
 - Minimum disk space: 1GB
 - Memory: At least 512MB
 
-# Requirements (backend); Windows
+# Requirements Windows
 
+- Windows Server 2010 or newer; Windows XP or newer
 - Java 21 or newer
 - Minimum disk space: 1GB
 - Memory: At least 1GB free
