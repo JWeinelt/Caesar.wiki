@@ -6,6 +6,8 @@
 - [[Install (Frontend)]]
 - [[Setup Guide]]
 - [[How to secure Caesar]]
+- [[API]]
+- - [[Developer Conventions]]
 - [[FAQ]]
 - [Website](https://caesarnet.cloud)
 
