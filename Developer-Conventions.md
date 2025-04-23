@@ -22,7 +22,7 @@ These guidelines are aimed to make the work on **Caesar Backend** easier for eve
 
 #### 📌 Classes & Files
 
--   One class per file. ``Enum``s may be declared in another class file if it makes sense.
+-   One class per file. ``Enum``s may be declared in the same class file if it makes sense.
 -   Class names are **substantives** in PascalCase:  
     `ServerManager`, `PerformanceStats`
     
