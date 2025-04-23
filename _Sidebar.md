@@ -3,7 +3,7 @@
 - [[Home]]
 - [[Introduction]]
 - [[Installation (Backend)]]
-- [[Installation (Frontend)]]
+- [[Installation (Client)]]
 - [[Setup Guide]]
   - [[Further Steps]]
   - [[How to secure Caesar]]
