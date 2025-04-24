@@ -1,19 +1,19 @@
 ## 📚 Table of contents
 
-- [[Home]]
-- [[Installation (Backend)]]
-- [[Installation (Client)]]
-- [[Setup Guide]]
-  - [[Database]]
-  - [[Further Steps]]
-  - [[How to secure Caesar]]
-- [[API]]
-  - [[Developer Conventions]]
-  - [[API Reference]]
-  - [[Community Projects]]
-  - [[Contributing]]
-- [[FAQ]]
-- [Website](https://caesarnet.cloud)
+[[Home]]
+[[Installation (Backend)]]
+[[Installation (Client)]]
+[[Setup Guide]]
+  [[Database]]
+  [[Further Steps]]
+  [[How to secure Caesar]]
+[[API]]
+  [[Developer Conventions]]
+  [[API Reference]]
+  [[Community Projects]]
+  [[Contributing]]
+[[FAQ]]
+[Website](https://caesarnet.cloud)
 
 ---
 
