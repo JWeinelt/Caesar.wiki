@@ -10,6 +10,7 @@
 - [[API]]
   - [[Developer Conventions]]
   - [[API Reference]]
+  - [[Community Projects]]
   - [[Contributing]]
 - [[FAQ]]
 - [Website](https://caesarnet.cloud)
