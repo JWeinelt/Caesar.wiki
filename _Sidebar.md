@@ -12,6 +12,7 @@
   - [[API Reference]]
   - [[Community Projects]]
   - [[Contributing]]
+  - [[Creating plugins]]
 - [[FAQ]]
 - [Website](https://caesarnet.cloud)
 
