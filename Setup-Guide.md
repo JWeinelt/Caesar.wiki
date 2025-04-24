@@ -65,8 +65,10 @@ Type the name of the database schema Caesar should use.
 
 Now, Caesar creates a user with these credentials:
 
-**Username: **admin
-**Password: **Setup123
+**Username:** `admin`
+
+**Password:** `Setup123`
+
 
 > [!CAUTION]
 > The `admin` user persists only for 20 minutes!
