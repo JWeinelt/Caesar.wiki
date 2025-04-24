@@ -20,4 +20,4 @@ maven {
 ```
 
 > [!NOTE]
-> This repository is **only** for basic modules and the base API provided by this project. Read more about that in [Community Development](Community Development).
+> This repository is **only** for basic modules and the base API provided by this project. Read more about that in [Community Development]().
