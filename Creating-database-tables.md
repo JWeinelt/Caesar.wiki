@@ -1,4 +1,4 @@
-To register new tables for the Caesar database, you have to create a new table using the `DatabaseTable`` object.
+To register new tables for the Caesar database, you have to create a new table using the `DatabaseTable` object.
 
 ```java
 public void createTable() {
