@@ -26,6 +26,3 @@
 - [Website](https://caesarnet.cloud)
 - [Discord](https://dc.caesarnet.cloud)
 
----
-
-Join our [Discord Server](https://dc.caesarnet.cloud) for help, questions and to know our community!
