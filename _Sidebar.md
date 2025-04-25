@@ -8,6 +8,7 @@
   - [[Database]]
   - [[Further Steps]]
   - [[How to secure Caesar]]
+- [[Common errors]]
 - [[API]]
   - [[Developer Conventions]]
   - [[API Reference]]
