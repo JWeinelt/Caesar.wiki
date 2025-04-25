@@ -10,9 +10,16 @@
 - [[API]]
   - [[Developer Conventions]]
   - [[API Reference]]
-  - [[Community Projects]]
   - [[Contributing]]
-  - [[Creating plugins]]
+  - [[Community Projects]]
+    - [[Creating plugins]]
+    - [[Creating new UIs in Client]]
+    - [[Registering Events]]
+    - [[Calling events]]
+    - [[Making console commands]]
+    - [[Creating configuration files]]
+    - [[Creating database tables]]
+    - [[Using databases]]
 - [[FAQ]]
 - [Website](https://caesarnet.cloud)
 
