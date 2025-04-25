@@ -17,7 +17,31 @@ This object serves as the main entry point to perform SQL statements, queries, a
 
 ### 🏗️ Creating Tables
 
-To create new tables, please refer to the [Creating database tables](https://github.com/JWeinelt/Caesar/wiki/Creating-database-tables) page for full details.
+To register a new table for your plugin, use the `DatabaseTable` builder:
+```java
+public void createTable() {
+  DatabaseTable table = DatabaseTable.Builder("example_table", yourPluginInstance) // Plugin instance ensures table ownership
+    .addColumn("id", ColumnType.INTEGER, ColumnProperty.UNIQUE, ColumnProperty.AUTO_INCREMENT)
+    .addColumn("other", ColumnType.STRING)
+    .columnDefault("other", "somedefault")
+    .build();
+
+  databaseRegistry.registerTable(table);
+}
+```
+
+You may also configure **primary **and **foreign **keys during the build process:
+
+```java
+DatabaseTable.Builder("my_table", yourPlugin)
+  .addColumn("id", ColumnType.INTEGER, ColumnProperty.UNIQUE, ColumnProperty.AUTO_INCREMENT)
+  .addColumn("category_id", ColumnType.INTEGER)
+  .primary("id")
+  .foreign("category_table", "category_id", "category_id")
+  .build();
+```
+
+For more details and advanced examples, see the [Creating database tables](https://github.com/JWeinelt/Caesar/wiki/Creating-database-tables) wiki page.
 
 ### 📦 Retrieving a Table
 
