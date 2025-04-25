@@ -1,4 +1,6 @@
 # 🏛️ Documentation
+![Version](https://img.shields.io/badge/Version-v1.0.1+-blue)![Update](https://img.shields.io/badge/Last_update-25.04.2025-yellow)
+
 Welcome to the docs of Caesar. With this guide, you will be ready for production with Caesar.
 We'll cover how to install and configure it, how to use the developer API and some things that are really good to know.
 
