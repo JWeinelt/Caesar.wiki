@@ -5,6 +5,7 @@ Welcome to the docs of Caesar. With this guide, you will be ready for production
 We'll cover how to install and configure it, how to use the developer API and some things that are really good to know.
 
 Let's get started!
+[Installing the client on your computer](https://github.com/JWeinelt/Caesar/wiki/Installation-%28Client%29) | [Installing the server](https://github.com/JWeinelt/Caesar/wiki/Installation-%28Backend%29)
 
 
 Do you want to support this project?
