@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Installation (Backend)]]
+  - [Install backend via Docker](Docker-Bakend)
 - [[Installation (Client)]]
 - [[Setup Guide]]
   - [[Database]]
