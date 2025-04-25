@@ -20,8 +20,8 @@
     - [[Calling events]]
     - [[Making console commands]]
     - [[Creating configuration files]]
-    - [[Creating database tables]]
     - [[Using databases]]
+    - [[Creating database tables]]
 ---
 - [FAQ](https://github.com/JWeinelt/Caesar/wiki/Frequently-Asked-Questions-(FAQ))
 - [Website](https://caesarnet.cloud)
