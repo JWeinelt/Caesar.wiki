@@ -21,7 +21,7 @@
     - [[Creating configuration files]]
     - [[Creating database tables]]
     - [[Using databases]]
-- [[FAQ]]
+- [FAQ](Frequently Asked Questions (FAQ))
 - [Website](https://caesarnet.cloud)
 
 ---
