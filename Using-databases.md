@@ -1,51 +1,104 @@
-You are able to use the database provided by the core system with your plugin.
+The Caesar core system provides a simple and safe API for plugins to interact with the internal SQL database. This guide will walk you through how to retrieve, create, and manipulate database tables with your plugin.
 
-To do so, you need to retrieve the `DatabaseRegistry`:
+> 🏛️ Inspired by Roman order and structure, Caesar enforces clear ownership and safe data access across all modules.
+
+### 📥 Getting Access to the Database
+
+To begin, retrieve the `DatabaseRegistry` for your plugin:
 
 ```java
 DatabaseRegistry databaseRegistry = DatabaseRegistry.getInstance(yourPlugin);
 ```
 
-With this object, you are able to perform SQL statements, queries and create tables.
+This object serves as the main entry point to perform SQL statements, queries, and table creation.
 
 > [!CAUTION]
-> For security reasons, you need the `DatabaseTable` object of a table to delete it. Therefore, you can't delete any tables created by other plugins or by the Caesar core.
+> For safety, you can only delete tables that your plugin created. Attempting to delete tables managed by Caesar Core or other plugins will not work.
 
-Have a look at [this page](https://github.com/JWeinelt/Caesar/wiki/Creating-database-tables) to see how you can create new tables.
+### 🏗️ Creating Tables
 
-### Retrieving a `DatabaseTable` object
-To get an object of a table created by your plugin, just call it from the `databaseRegistry`:
+To create new tables, please refer to the [Creating database tables](https://github.com/JWeinelt/Caesar/wiki/Creating-database-tables) page for full details.
+
+### 📦 Retrieving a Table
+
+To retrieve a table object:
+
 ```java
-// If the table was not created by the plugin, it is read-only.
 DatabaseTable table = databaseRegistry.getTable("sometable");
 ```
-After that, you can execute different operations directly on the table:
+
+> [!WARNING] 
+> If the table was not created by your plugin, it will be read-only.
+
+### ✍️ Insert a New Row
+
 ```java
-// Insert a row
 DatabaseRow row = table.createNewRow()
   .value("id", 1)
-  .value("other", "somevalue"); // Make a new row and set the values for the columns
-table.insertRow(databaseRow); // Execute the action
-// For batch processing: table.insertRowBatch(DatabaseRow... rows);
+  .value("other", "somevalue");
 
-// Create a new object that makes a WHERE condition
-// Can be used with UPDATE, DELETE, SELECT
-ExecuteCondition condition = new ExecuteCondition().require("column", "value").requireLower("intValue", 1);
+table.insertRow(row);
+```
 
-// Prepares an UPDATE statement. You can define which columns are updated with which values.
-RowUpdate update = new RowUpdate().column("column", "value");
-// Update the row(s) specified by the WHERE condition setting the columns add to the RowUpdate object
+You may also insert multiple rows in a batch:
+
+```java
+table.insertRowBatch(row1, row2, ...);
+```
+
+### 🔍 Conditions (WHERE clauses)
+
+Use `ExecuteCondition` to define SQL-like WHERE conditions:
+
+```java
+ExecuteCondition condition = new ExecuteCondition()
+  .require("column", "value")
+  .requireLower("intValue", 1);
+```
+
+### 🔄 Updating Rows
+
+RowUpdate update = new RowUpdate()
+  .column("column", "newValue");
+
 table.updateRow(update, condition);
 
-// Deletes a row depending on the given WHERE condition
-table.deleteRow(condition);
+### ❌ Deleting Rows
 
-// Selecting data from the table
-ResultSet set = table.select(); // Also: table.select(condition) for WHERE
-// table.select(String[] columns, condition) for selecting only a set of columns
+```java
+table.deleteRow(condition);
+```
+
+### 📊 Selecting Data
+
+```java
+ResultSet set = table.select(); // or: table.select(condition)
+
 while (set.next()) {
-  // Do something with the result
+  // Access data
 }
 set.close();
-// Do not forget to close it to make it more performant.
 ```
+
+You may also want to select only some columns:
+```java
+table.select(new String[]{"id", "example"}); // You can specify a condition after the array/list of columns.
+table.select(Arrays.asList("another", "column"));
+```
+
+> [!TIP]
+> Always close your ResultSet to improve performance and avoid resource leaks.
+
+### 🛡️ Plugin Safety and Isolation
+
+Plugins cannot modify or delete tables that they do not own.
+
+Any unauthorized actions will result in a warning and be blocked.
+
+### 🔮 Coming Soon (Planned Features)
+
+- `selectAsync(...)` with `CompletableFuture` support for async access
+- Lightweight ORM-style annotations for class mapping
+- Core-logged table creation and deletion events
+
+> “Scientia potentia est.” – Knowledge is power. With Caesar, you wield it responsibly.
