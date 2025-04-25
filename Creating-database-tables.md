@@ -9,3 +9,12 @@ public void createTable() {
     .build();
   databaseRegistry.registerTable(table);
 ```
+
+You may also configure primary and foreign keys for your table:
+```java
+DatabaseTable.Builder(...)
+  ...
+  .primary("column")
+  .foreign(otherTable, "foreignColumn", "thisColumn")
+  .build();
+```
