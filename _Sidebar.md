@@ -8,6 +8,7 @@
   - [[Database]]
   - [[Further Steps]]
   - [[How to secure Caesar]]
+  - [[List of plugins supported by Caesar]]
 - [[Common errors]]
 - [[API]]
   - [[Developer Conventions]]
