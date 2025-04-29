@@ -16,7 +16,6 @@
 - [[API]]
   - [[Developer Conventions]]
   - [[API Reference]]
-  - [[Contributing]]
   - [[Community Projects]]
     - [[Creating plugins]]
     - [[Creating new UIs in Client]]
