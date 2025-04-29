@@ -92,5 +92,5 @@ Key | Type | Description
 }
 ```
 
-> [!INFO]
-When setting `client.hasPage` to `true`, you **must** create a `page.json` file.
+> [!NOTE]
+> When setting `client.hasPage` to `true`, you **must** create a `page.json` file.
