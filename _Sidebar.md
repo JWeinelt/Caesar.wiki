@@ -11,7 +11,7 @@
     - [[Connecting LuckPerms REST]]
   - [[How to secure Caesar]]
   - [[List of plugins supported by Caesar]]
-- [[Common errors]]
+- [[Common pitfalls]]
 - [[API]]
   - [[Developer Conventions]]
   - [[API Reference]]
