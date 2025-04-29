@@ -1,3 +1,6 @@
+> [!WARNING]
+> This feature is still **work in progress.** It may not be finished yet or may contain bugs.
+
 This guide provides more advanced patterns for defining tables using the Caesar plugin database API. If you're unfamiliar with the basics, start with the main guide here: [Creating database tables](https://github.com/JWeinelt/Caesar/wiki/Creating-database-tables).
 
 ### 🔗 Composite Keys
