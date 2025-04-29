@@ -1,3 +1,6 @@
+> [!WARNING]
+> This feature is still **work in progress.** It may not be finished yet or may contain bugs.
+
 The Caesar core system provides a simple and safe API for plugins to interact with the internal SQL database. This guide will walk you through how to retrieve, create, and manipulate database tables with your plugin.
 
 > 🏛️ Inspired by Roman order and structure, Caesar enforces clear ownership and safe data access across all modules.
