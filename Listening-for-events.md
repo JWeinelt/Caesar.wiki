@@ -1,3 +1,6 @@
+> [!WARNING]
+> This feature is still **work in progress.** It may not be finished yet or may contain bugs.
+
 Now you know how to define and call events, but what about listening to it?
 
 Creating event listeners is really simple:
