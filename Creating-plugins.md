@@ -1,3 +1,6 @@
+> [!WARNING]
+> This feature is still **work in progress.** It may not be finished yet or may contain bugs.
+
 This page will guide you through the development process of an example plugin for the Caesar system.
 
 ### Prerequisites
