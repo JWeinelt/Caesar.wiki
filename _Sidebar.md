@@ -23,6 +23,7 @@
     - [[Calling events]]
     - [[Listening for events]]
     - [[Making console commands]]
+    - [[Making in-game commands]]
     - [[Creating configuration files]]
     - [[Using databases]]
     - [[Creating database tables]]
