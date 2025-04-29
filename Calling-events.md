@@ -1,3 +1,6 @@
+> [!WARNING]
+> This feature is still **work in progress.** It may not be finished yet or may contain bugs.
+
 Now, after creating an event, we also want it to be called at particular actions.
 To achieve that, we are using `Registry` again:
 
