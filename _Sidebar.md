@@ -6,7 +6,9 @@
 - [[Installation (Client)]]
 - [[Setup Guide]]
   - [[Database]]
-  - [[Further Steps]]
+  - Further Steps
+    - [[Connecting single servers]]
+    - [[Connecting LuckPerms REST]]
   - [[How to secure Caesar]]
   - [[List of plugins supported by Caesar]]
 - [[Common errors]]
