@@ -21,6 +21,7 @@
     - [[Creating new UIs in Client]]
     - [[Registering Events]]
     - [[Calling events]]
+    - [[Listening for events]]
     - [[Making console commands]]
     - [[Creating configuration files]]
     - [[Using databases]]
