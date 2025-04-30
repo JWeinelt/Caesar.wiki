@@ -25,7 +25,7 @@ After these basics, Caesar needs a connection to a database.
 
 **Which type of database do you want to use?**
 
-*Available answers: `MySQL`, `MSSQL`*
+*Available answers: `MySQL`, `MSSQL`, `MariaDB`, `PostgreSQL`, `OracleSQL`, `SQLite`, `H2`*
 
 Use one of the available answers, depending on your database.
 
