@@ -10,7 +10,7 @@ Welcome to the FAQ page for **Caesar**, the unified control and moderation backe
 
 ## 📦 Is Caesar still under active development?
 
-Yes! While older prototypes like the *CloudNETWebpanel* were discontinued, **Caesar** is the official and active successor. It is being developed by the **Unified Vision** team and will be available as a Docker container soon.
+Yes! While older prototypes like the *CloudNETWebpanel* were discontinued, **Caesar** is the official and active successor. It is being developed by the **Julian Weinelt** and will be available as a Docker container soon.
 
 ---
 
@@ -37,11 +37,13 @@ More features are planned in future versions.
 
 Caesar uses a modular database system. Natively it supports: MySQL/MariaDB, MSSQL, PostgreSQL, Oracle SQL, H2, SQLite. 
 
+Please remember, H2 and SQLite are **not recommended** for productive environments.
+
 ---
 
 ## 🚀 Can I run Caesar in Docker?
 
-At this time: no – Docker support is planned. You can:
+At this time: no – Docker support is planned.
 
 Instructions will be provided in the [README](../README.md) once Docker is officially supported.
 
@@ -73,7 +75,7 @@ Unlike generic panels, **Caesar** is:
 
 ## 📜 Where does the name “Caesar” come from?
 
-Just as Julius Caesar unified and reformed a fractured republic, **Caesar** unifies server administration across multiple systems and tools. It brings clarity, order, and power into one consistent backend.
+Just as Julius Caesar unified and reformed a fractured republic, **Caesar** unifies server administration across multiple systems and tools. It brings clarity, order, and power into one consistent backend. (The creator had Latin in school and loves Latin names 😂)
 
 ---
 
@@ -86,6 +88,7 @@ Upcoming features include:
 - Live consoles
 - Integration of server outside of CloudNET
 - A plugin marketplace
+- Support for other Minecraft plugins with their API
 
 Join our journey and help shape the future!
 
@@ -97,11 +100,18 @@ Please open an [issue on GitHub](https://github.com/JWeinelt/Caesar/issues) or j
 
 ---
 
+## 🛜 Will there be support for SimpleCloud or other tools?
+
+At this time, SimpleCloud does not provide a REST API. Therefore, Caesar can't hook into it. When it gets this API, it will be added.
+If you need other tools to be supported, open an issue about that.
+
+---
+
 ## 🕰️ Is there a changelog?
 
 Yes – you can find version history and important changes in [the discussions](https://github.com/JWeinelt/Caesar/discussions).
 
 ---
 
-_Caesar is being forged with passion by Unified Vision – for a more powerful, elegant, and humane Minecraft administration experience._
+_Caesar is being forged with passion by Julian Weinelt – for a more powerful, elegant, and humane Minecraft administration experience._
 
