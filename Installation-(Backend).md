@@ -1,7 +1,7 @@
 
 # Requirements Unix-like systems
 
-- Java 21 or newer
+- Java 17 or newer
 - ``screen`` application
 - ``wget`` and ``unzip`` or ``tar``
 - Minimum disk space: 1GB
