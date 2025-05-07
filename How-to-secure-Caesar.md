@@ -35,3 +35,6 @@ Also, you can add optional options to the backups:
 - The timing
 - If the backup should be validated
 - Place to store
+
+### 5.: Use the role & permission system
+Caesar provides a role-based permission system, but you also assign permissions directly to a user. For example, a supporter doesn't need access to all configuration files, a developer to support tickets and bans, etc.
