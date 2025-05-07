@@ -8,7 +8,6 @@
   - [[Database]]
   - Further Steps
     - [[Connecting single servers]]
-    - [[Users and permissions]]
     - [[Using the CaesarBridge plugin]]
     - [[Users and permissions]]
     - [[Connecting LuckPerms REST]]
