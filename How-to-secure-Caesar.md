@@ -38,3 +38,22 @@ Also, you can add optional options to the backups:
 
 ### 5.: Use the role & permission system
 Caesar provides a role-based permission system, but you also assign permissions directly to a user. For example, a supporter doesn't need access to all configuration files, a developer to support tickets and bans, etc.
+
+### Using the password policy
+You may also create a **password policy rule** for users on your instance. This will enforce rules for the users' passwords such as:
+- have to use **lowercase** and **uppercase** letters
+- have to use **digits**
+- have to use **symbols**
+- set minimum/maximum length
+- set password expiry
+
+> [!WARNING]
+> **Password** expiry is **not recommended** in production use, as it may make password not that secure.
+> Humans tend to use passwords within patterns, which may cause security issues.
+
+#### How to enable and configure password policies
+1. Go to the panel under `settings -> administration`
+2. Click `security`
+3. Under `password policy`, click the check button to enable it.
+4. Select the rules you want to apply.
+5. Click `Apply changes` to send the new configuration to the server and all clients.
