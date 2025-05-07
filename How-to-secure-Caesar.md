@@ -48,7 +48,7 @@ You may also create a **password policy rule** for users on your instance. This 
 - set password expiry
 
 > [!WARNING]
-> **Password** expiry is **not recommended** in production use, as it may make password not that secure.
+> **Password expiry** is **not recommended** in production use, as it may make password not that secure.
 > Humans tend to use passwords within patterns, which may cause security issues.
 
 #### How to enable and configure password policies
