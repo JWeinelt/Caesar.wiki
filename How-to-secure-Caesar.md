@@ -10,7 +10,8 @@ You're able to define password rules for your users.
 ### 2.: Don't share any credentials
 **No one** should know your password except yourself. If someone needs access to the system, give them a temporary user.
 
-The support on Discord or other channel **will never** ask for any credentials!
+> [!WARNING]
+> The support on Discord or other channel **will never** ask for any credentials!
 
 ### 3.: Use a secured address
 Caesar supports installing an SSL certificate. This will make your connection secure (http://caesar.example.com -> https://caesar.example.com)
