@@ -1,7 +1,7 @@
 If you need assistance with Caesar, there are several ways to get support.
 
-* 💬 Visit the **[[official forum](https://forum.caesarnet.cloud/)](https://forum.caesarnet.cloud)** to ask questions and find answers from the community. Please make sure to follow the forum guidelines.
-* 💡 Join the **[[Discord server](https://dc.caesarnet.cloud/)](https://dc.caesarnet.cloud)** to get help directly from other users and the Caesar team. You can post in community channels or open a private support ticket.
+* 💬 Visit the **[official forum](https://forum.caesarnet.cloud/)** to ask questions and find answers from the community. Please make sure to follow the forum guidelines.
+* 💡 Join the **[Discord server](https://dc.caesarnet.cloud/)** to get help directly from other users and the Caesar team. You can post in community channels or open a private support ticket.
 
 > Users with 🥈 Silver or 🥇 Gold support tiers receive **direct support from Caesar staff for free**.
 
