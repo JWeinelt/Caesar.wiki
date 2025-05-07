@@ -43,6 +43,7 @@ CAESAR%123.456.78.9%temp-5899:NjL4y6IZTI69f6g&&CAS-ENCR#2SRT89LSF20363qwLz5e985X
 ### ✅ Security Details
 
 * The **temporary account is valid for 10 minutes** only.
+* You may end the session **any time.**
 * When a supporter attempts to log in, **you must manually approve the login**.
 * All support clients used by Caesar staff carry a **digital certificate** to verify their identity.
 
