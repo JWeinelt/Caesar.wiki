@@ -27,6 +27,7 @@
     - [[Creating configuration files]]
     - [[Using databases]]
     - [[Creating database tables]]
+- [[Getting Support]]
 ---
 - [FAQ](https://github.com/JWeinelt/Caesar/wiki/Frequently-Asked-Questions-(FAQ))
 - [Website](https://caesarnet.cloud)
