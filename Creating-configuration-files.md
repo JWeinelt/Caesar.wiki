@@ -1,3 +1,6 @@
+> [!WARNING]
+> This feature is still **work in progress.** It may not be finished yet or may contain bugs.
+
 Caesar serializes all configuration files with GSON. These are all managed within ``LocalStorage``. This will show you how to register a new configuration file and how to load/save it.
 
 ### 🛫 Getting started: your configuration class
