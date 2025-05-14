@@ -60,6 +60,21 @@ public class YourPlugin extends CPlugin {
   public void onDisable() {
     // What should your plugin do when its being disabled?
   }
+
+  @Override
+  public void onBukkitEnable() {
+    // Code at enable startup when loaded on CaesarBridge goes here.
+  }
+  
+  @Override
+  public void onBukkitDisable() {
+    // Called when plugin is using CaesarBridge and is being disabled.
+  }
+
+  @Override
+  public void onBukkitLoad() {
+    // Called when plugin is loaded by CaesarBridge.
+  }
 }
 ```
 
@@ -88,6 +103,7 @@ Key | Type | Description
 -- | -- | --
 `mainClass `| `string `| Fully qualified class name that acts as the plugin's main entry point (e.g., `com.yourplugin.MainClass`).
 `minAPIVersion` | `string `| Minimum Caesar API version required to load this plugin. Prevents compatibility issues.
+`useBridge` | `boolean` | If this plugin is compatible with CaesarBridge.
 
 ### 🖥️ `client`
 This section defines how the plugin interacts with the Caesar Client, especially if it adds visual elements or pages.
@@ -122,3 +138,10 @@ Key | Type | Description
 
 > [!NOTE]
 > When setting `client.hasPage` to `true`, you **must** create a `page.json` file.
+
+## 🖇️ Using CaearBridge
+Caesar uses the component **CaesarBridge** to connect to Minecraft servers. It's a plugin that must be installed on every server, if:
+- The server is running stand-alone.
+- You want to use report or punishment features.
+- A plugin you've installed on the backend requires to be run on the Minecraft servers.
+
