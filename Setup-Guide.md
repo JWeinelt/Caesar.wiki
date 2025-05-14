@@ -63,11 +63,13 @@ Type the name of the database schema Caesar should use.
 
 ***
 
-Now, Caesar creates a user with these credentials:
+To get Caesar working, you have to create a database user with some privileges. Head to [this guide](https://github.com/JWeinelt/Caesar/wiki/Database) for more information.
+
+Now, Caesar creates an internal user with these credentials:
 
 **Username:** `admin`
 
-**Password:** `Setup123`
+**Password:** `admin`
 
 
 > [!CAUTION]
