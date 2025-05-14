@@ -10,6 +10,7 @@ Currently, the following storage types are supported:
 
 > [!TIP]
 > It is recommended to use a **dedicated database user** just for Caesar, which is restricted to just the host Caesar is running on.
+
 > [!WARNING]
 > Natively, Caesar supports both H2 and SQLite. These databases are **not recommended for productive systems.** Please note that subservers also may need access to a database. Therefore, when using SQLite or H2, some functions may not be available.
 
