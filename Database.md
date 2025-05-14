@@ -10,6 +10,8 @@ Currently, the following storage types are supported:
 
 > [!TIP]
 > It is recommended to use a **dedicated database user** just for Caesar, which is restricted to just the host Caesar is running on.
+> [!WARNING]
+> Natively, Caesar supports both H2 and SQLite. These databases are **not recommended for productive systems.** Please note that subservers also may need access to a database. Therefore, when using SQLite or H2, some functions may not be available.
 
 You **must create the schema/database `caesar`** before creating the user!  
 If you want to use another name, feel free to do so — but you will need to run the **advanced setup** accordingly.
@@ -108,6 +110,8 @@ GRANT ALL ON SCHEMA PUBLIC TO caesar;
 
 > [!NOTE]
 > For embedded use, just configure the path to your `.h2.db` file.
+> [!WARNING]
+> This mode is not recommended for production but is perfect for testing, small environments, or embedded systems.
 
 ## 📋 List of needed permissions
 Description | MySQL / MariaDB | MSSQL | PostgreSQL | Oracle SQL | SQLite / H2
