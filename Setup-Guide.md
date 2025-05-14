@@ -17,7 +17,7 @@ Choose a public IP address here, otherwise you won't be able to connect from out
 
 **Which port should Caesar use?**
 
-The default port is `49800`. Change it if you want.
+The default port is `49850`. Change it if you want.
 
 After these basics, Caesar needs a connection to a database.
 
