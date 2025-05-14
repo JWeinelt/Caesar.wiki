@@ -62,7 +62,7 @@ if (server.isRunning()) {
 #### 📌 Logging
 
 - Use **SLF4J** with **Logback**. No ``System.out``.
-- You may use the annotation ``@Slf4J``
+- Please do not use the annotation ``@Slf4J``. That's because of our custom modern Logger implementation to make it possible that errors are displayed in the panel.
     
 
 ```java
