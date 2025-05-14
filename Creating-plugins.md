@@ -109,7 +109,8 @@ Key | Type | Description
   },
   "caesar": {
     "mainClass": "com.yourplugin.MainClass",
-    "minAPIVersion": "1.0.1"
+    "minAPIVersion": "1.0.1",
+    "useBridge": "true"
   },
   "client": {
     "hasPage": true,
