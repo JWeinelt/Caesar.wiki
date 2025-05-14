@@ -41,6 +41,11 @@ Please remember, H2 and SQLite are **not recommended** for productive environmen
 
 ---
 
+## 🔓 What about MongoDB?
+Natively, Caesar does **not** support MongoDB. But you are free to make a pull request or create a Caesar plugin that adds it!
+
+
+
 ## 🚀 Can I run Caesar in Docker?
 
 At this time: no – Docker support is planned.
