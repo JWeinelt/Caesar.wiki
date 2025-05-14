@@ -44,7 +44,7 @@ If you want to use a different port than default, write the hostname with `:port
 
 **Enter your database username.**
 
-Here, you have to enter the name for the user Caesar should use. Head to [Securing Caesar]() for more information on how to make it safe.
+Here, you have to enter the name for the user Caesar should use. Head to [Securing Caesar](https://github.com/JWeinelt/Caesar/wiki/How-to-secure-Caesar) for more information on how to make it safe.
 
 ***
 
