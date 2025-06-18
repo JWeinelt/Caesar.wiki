@@ -111,6 +111,7 @@ GRANT ALL ON SCHEMA PUBLIC TO caesar;
 
 > [!NOTE]
 > For embedded use, just configure the path to your `.h2.db` file.
+
 > [!WARNING]
 > This mode is not recommended for production but is perfect for testing, small environments, or embedded systems.
 
