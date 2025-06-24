@@ -127,3 +127,10 @@ If you downloaded the zip-File, extract it into the location you want Caesar to 
 > [!NOTE]
 > If you are using the self-extracting `setup.exe` file, you may need administrative permissions if you want Caesar to be run in e.g. `C:\Program Files\`.
 
+Now, you should have the following files and folders in your selected directory:
+```bash
+Caesar-Server.jar
+start.bat
+```
+
+Run ``start.bat`` to start your Caesar Server. It will create all further folders during setup.
