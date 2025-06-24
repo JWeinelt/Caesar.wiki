@@ -33,7 +33,7 @@ public void createTable() {
 }
 ```
 
-You may also configure **primary **and **foreign **keys during the build process:
+You may also configure **primary** and **foreign** keys during the build process:
 
 ```java
 DatabaseTable.Builder("my_table", yourPlugin)
@@ -85,10 +85,12 @@ ExecuteCondition condition = new ExecuteCondition()
 
 ### 🔄 Updating Rows
 
+```java
 RowUpdate update = new RowUpdate()
   .column("column", "newValue");
 
 table.updateRow(update, condition);
+```
 
 ### ❌ Deleting Rows
 
@@ -104,7 +106,7 @@ ResultSet set = table.select(); // or: table.select(condition)
 while (set.next()) {
   // Access data
 }
-set.close();
+set.close(); // Always close the set after working with it. It will free your memory.
 ```
 
 You may also want to select only some columns:
