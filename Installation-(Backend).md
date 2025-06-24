@@ -1,5 +1,5 @@
 
-# Requirements Unix-like systems
+### Requirements (Unix-like systems)
 
 - Java 21 or newer
 - ``screen`` application
@@ -7,9 +7,9 @@
 - Minimum disk space: 1GB
 - Memory: At least 512MB
 
-# Requirements Windows
+### Requirements (Windows)
 
-- Windows Server 2010 or newer; Windows XP or newer
+- Windows Server 2010 or newer; Windows XP or newer (64 Bit recommended)
 - Java 21 or newer
 - Minimum disk space: 1GB
 - Memory: At least 1GB free
@@ -17,10 +17,10 @@
 > [!WARNING]  
 > Natively, Windows XP is supported. But we don't officially support such old systems. Also, Windows 10 will be supported by us until October 2027.
 
-# Getting started
+### Getting started
 This documentation is divided into the setup steps for Linux and Windows, as the setup may vary between these systems. First, we start by installing the Caesar Backend on your Linux server.
 
-## Installing on Linux server
+#### Installing on Linux server
 
 > [!TIP]
 > On Linux systems, we recommend using ``wget`` to download the zip-file. Alternatively, you may use 
@@ -114,7 +114,7 @@ Now, you only have to execute
 ```
 There you go! Caesar is now starting.
 
-## Installing on Windows
+#### Installing on Windows
 > [!WARNING]
 > Although Windows is often used in business environments, we highly recommend using Caesar on Linux.
 
@@ -134,3 +134,10 @@ start.bat
 ```
 
 Run ``start.bat`` to start your Caesar Server. It will create all further folders during setup.
+
+### Running the setup
+The setup in the Caesar application itself is quite similar between all operating systems.
+You will be asked questions on how you want Caesar to be installed and with which options.
+
+#### Questions for basic configuration
+**Q1: 
