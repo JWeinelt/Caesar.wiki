@@ -155,3 +155,6 @@ Here you have to enter 2 letters depending on the language you want to use. Exam
 > If you want a particular language to be added, please open an [issue](https://github.com/JWeinelt/Caesar/issues)
 
 **Q2: On which host do you want Caesar to run?**
+Here you have to enter an IP address which should be used by Caesar to bind.
+> [!IMPORTANT]
+> You should use a public IP. Addresses like ``192.168.2.33` or `127.0.0.1` will result in client that are not able to connect to the server.
