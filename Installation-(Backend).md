@@ -139,6 +139,8 @@ Run ``start.bat`` to start your Caesar Server. It will create all further folder
 The setup in the Caesar application itself is quite similar between all operating systems.
 You will be asked questions on how you want Caesar to be installed and with which options.
 
+---
+
 #### Questions for basic configuration
 Question format:
 ```
@@ -147,6 +149,7 @@ Available Answers: x1, x2, x3 <-- All available options. If missing, there is no
 ```
 
 **Q1: Which language do you want to use?**
+
 Here you have to enter 2 letters depending on the language you want to use. Examples:
 - ``en`` for English
 - ``de`` for German
@@ -155,11 +158,15 @@ Here you have to enter 2 letters depending on the language you want to use. Exam
 > If you want a particular language to be added, please open an [issue](https://github.com/JWeinelt/Caesar/issues)
 
 **Q2: On which host do you want Caesar to run?**
+
 Here you have to enter an IP address which should be used by Caesar to bind.
 > [!IMPORTANT]
 > You should use a public IP. Addresses like ``192.168.2.33`` or `127.0.0.1` will result in clients that are not able to connect to the server.
 
 **Q3: Which port should Caesar use?**
+
 Enter a port the main server should start on. Default is `48000`.
 Note that services like the voice server, client link and other instances will use a port which got increased by this port.
 The individual ports can be changed later.
+
+After finishing the basics, you will have to enter the settings for the database.
