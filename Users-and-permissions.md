@@ -1,3 +1,7 @@
+> [!WARNING]
+> This feature is still **work in progress.** It may not be finished yet or may contain bugs.
+
+
 ## Managing users
 ### Creating a new user
 To create a new user, you have to meet the following requirements:
