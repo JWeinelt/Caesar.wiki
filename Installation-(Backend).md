@@ -158,3 +158,8 @@ Here you have to enter 2 letters depending on the language you want to use. Exam
 Here you have to enter an IP address which should be used by Caesar to bind.
 > [!IMPORTANT]
 > You should use a public IP. Addresses like ``192.168.2.33`` or `127.0.0.1` will result in clients that are not able to connect to the server.
+
+**Q3: Which port should Caesar use?**
+Enter a port the main server should start on. Default is `48000`.
+Note that services like the voice server, client link and other instances will use a port which got increased by this port.
+The individual ports can be changed later.
