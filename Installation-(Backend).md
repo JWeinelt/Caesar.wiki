@@ -140,4 +140,18 @@ The setup in the Caesar application itself is quite similar between all operatin
 You will be asked questions on how you want Caesar to be installed and with which options.
 
 #### Questions for basic configuration
-**Q1: 
+Question format:
+```
+question [x1] <-- Default value. Hit RETURN to use it.
+Available Answers: x1, x2, x3 <-- All available options. If missing, there is none.
+```
+
+**Q1: Which language do you want to use?**
+Here you have to enter 2 letters depending on the language you want to use. Examples:
+- ``en`` for English
+- ``de`` for German
+
+> [!TIP]
+> If you want a particular language to be added, please open an [issue](https://github.com/JWeinelt/Caesar/issues)
+
+**Q2: On which host do you want Caesar to run?**
