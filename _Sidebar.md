@@ -28,6 +28,7 @@
     - [[Creating configuration files]]
     - [[Using databases]]
     - [[Creating database tables]]
+    - [[Adding Support for new databases]]
 - [[Getting Support]]
 ---
 - [FAQ](https://github.com/JWeinelt/Caesar/wiki/Frequently-Asked-Questions-(FAQ))
