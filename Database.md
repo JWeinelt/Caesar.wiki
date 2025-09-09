@@ -2,11 +2,6 @@ Caesar backend needs a database environment in order to work.
 Currently, the following storage types are supported:
 
 - MySQL (including **MariaDB**)
-- **MSSQL**
-- **PostgreSQL**
-- **Oracle SQL**
-- **SQLite**
-- **H2**
 
 > [!TIP]
 > It is recommended to use a **dedicated database user** just for Caesar, which is restricted to just the host Caesar is running on.
